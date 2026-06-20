@@ -1,0 +1,30 @@
+body{
+     background-image: linear-gradient(to left, rgba(0, 0, 0, 0.1), rgba(255, 255, 255, 1)), 
+                    url("img/bg_image.jpg");
+}
+
+.alltext{
+    width: 300px;
+    margin-left: 50px;
+    margin-top: 100px;
+}
+h1{
+    font-size: 50px;
+}
+
+p{
+    font-size: 22px;
+}
+
+#underline{
+    border-bottom: 5px solid #0CA5E9;
+}
+
+.btn{
+    margin-top: 10px;
+    color: aliceblue;
+    font-weight: bold;
+    border: none;
+    background: #0CA5E9;
+    padding: 20px 30px;
+}
